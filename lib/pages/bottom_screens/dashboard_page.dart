@@ -50,8 +50,8 @@ class _DashboardPageState extends State<DashboardPage> {
             ),   
 
         ],
-        backgroundColor: Colors.amber,
-        selectedItemColor: Colors.white,
+        backgroundColor: const Color.fromARGB(255, 209, 197, 159),
+        selectedItemColor: const Color.fromARGB(255, 191, 0, 233),
         unselectedItemColor: Colors.black,
         currentIndex: _selectedIndex,
         onTap: (index){

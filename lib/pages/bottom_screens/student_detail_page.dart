@@ -181,8 +181,6 @@ class StudentPage extends StatelessWidget {
                               itemCount: lstStudents.length,
                               itemBuilder: (context, index) {
                                 final student = lstStudents[index];
-
-
                                 return Padding(
                                 padding: const EdgeInsets.symmetric(vertical: 8),
                                 child: Row(

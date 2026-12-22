@@ -73,8 +73,8 @@ class AocPage extends StatelessWidget {
                           
                         },
                         style: ElevatedButton.styleFrom(
-                          backgroundColor: const Color.fromARGB(255, 184, 146, 170),
-                          foregroundColor: const Color.fromARGB(255, 229, 249, 255),
+                          backgroundColor: const Color.fromARGB(255, 197, 224, 229),
+                          foregroundColor: const Color.fromARGB(255, 179, 30, 185),
                           padding: const EdgeInsets.all(14),
                         ),
                         child: const Text("Calculate Area"),
